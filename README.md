@@ -1,3 +1,5 @@
+English | [中文](README.zh-CN.md)
+
 # Claude Model Router Proxy
 
 A lightweight local proxy for [Claude Code](https://claude.ai/code) that automatically routes API requests to different models based on content type:
